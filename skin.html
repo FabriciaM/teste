@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <!---BOOTSTRAP ICONS-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!---BOOTSTRAP icons fim-->
+    <title>Malf Beauty Cosméticos</title>
+</head>
+
+<body>
+    <header>
+        <div id="cabecalho">
+            <div id="logo"><a href="index.html"><img src="imagens/logo malf.png" alt="" width="200px"></a></div>
+            <div id="menu">
+                <a href="#">Home</a>
+                <a class="categorias">Categorias</a>
+                <a href="#">Blog</a>
+                <a href="#">Sobre</a>
+                <a href="# ">Contatos</a>
+            </div>
+
+            <div id="carrinho-img">
+                <a href="#"> <button onclick="Carrinho()"> <i class="bi bi-bag-heart-fill"></i></button></a>
+                <span id="quantidade-itens">0</span>
+            </div>
+
+            <div id="pesquisa">
+                <input type="text" placeholder="Pesquise" class="pesquisa-input">
+                <a href="#" class="pesquisa-link"><i class="bi bi-search"></i></a>
+            </div>
+             <nav class="navbar-mobile">
+                    <button id="btnMenuMobile"onclick= "menuMobile.hidden^=1"><i class="bi bi-list"></i></button>
+
+                    <ul id="menuMobile" hidden>
+                        <li><a href="#">Home</a></li>
+                        <li><a class="categorias">Categorias</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Sobre</a></li>
+                        <li><a href="#">Contatos</a></li>
+                    </ul>
+                </nav>
+        </div>
+    </header>
+
+    <div id="corpo">
+        <div class="titesub">
+            <h2 class="titmais">Cuidados com a Pele</h2>
+            <p class="subtitulo">Escolha sua principal necessidade de cuidado com a pele.</p>
+        </div>
+
+        <div class="banner">
+            <img src="imagens/banner.png" alt="" class="banner-img">
+        </div>
+
+        <div class="carrossel-produtos">
+
+            <div class="txtEbtns">
+                <h2>Produtos Creamy</h2>
+                <div class="btns-carousel">
+                    <button onclick="voltar()">◀</button>
+                    <button onclick="avancar()">▶</button>
+                </div>
+            </div>
+
+
+            <div class="track" id="track">
+                <!-- estes produtos podem vir do JS depois -->
+                <div class="itens">
+
+                    <div class="produtos">
+                    <img src="imagens/A1.png">
+                    <h3>Kit Antiacne</h3>
+                    <p class="des">Ajuda a controlar a oleosidade, prevenir novas erupções e recuperar a saúde e o viço
+                        da pele</p>
+                    <p>R$259,98</p>
+                    <button onclick="adicionarAoCarrinho('Kit Antiacne', 259.98,'imagens/A1.png')">Comprar</button>
+                    </div>
+                </div>
+
+                <div class="itens">
+                    <div class="produtos">
+                        <img src="imagens/A2.png">
+                    <h3>Sérum Antiacne Adapalenato</h3>
+                    <p class="des">Apresenta efeito anti-aging com melhora de linhas finas e aparência geral da pele.</p>
+                    <p>R$119,99</p>
+                    <button onclick="adicionarAoCarrinho('Sérum Antiacne Adapalenato', 119.99,'imagens/A2.png')">Comprar</button>
+                    </div>
+                </div>
+
+                <div class="itens">
+                    <div class="produtos">
+                    <img src="imagens/A3.png">
+                     <h3>Tônico Antioleosidade - <br>  Ácido Salicílico</h3>
+                    <p class="des">Reduz poros dilatados e melhora a textura da pele</p>
+                    <p>R$89,99</p>
+                    <button onclick="adicionarAoCarrinho('Tônico Antioleosidade - Ácido Salicílico', 89.99,'imagens/A3.png')">Comprar</button>
+                    </div>
+                </div>
+                <div class="itens">
+                    <div class="produtos">
+                    <img src="imagens/A4.png">
+                    <h3>Gel-creme Retexturizador Antioleosidade</h3>
+                    <p class="des">14% Ácido Glicólico + 2% Niacinamida + 0,5% LHA</p>
+                    <p>R$99,99</p>
+                    <button onclick="adicionarAoCarrinho('Gel-creme Retexturizador Antioleosidade', 99.99,'imagens/A4.png')">Comprar</button>
+                    </div>
+                </div>
+
+                <div class="itens">
+                    <div class="produtos">
+                    <img src="imagens/D1.png">
+                    <h3>Protetor Solar + Calming Cream</h3>
+                    <p class="des"> filtros orgânicos de última geração + Gel-creme Hidratante Calmante</p>
+                    <p>R$104,21</p>
+                    <button onclick="adicionarAoCarrinho('Protetor Solar + Calming Cream', 99.00,'imagens/D1.png')">Comprar</button>
+                    </div>
+                </div>
+                <div class="itens">
+                    <div class="produtos">
+                    <img src="imagens/D2.png">
+                    <h3>Ácido Glicólico + Ácido Mandélico</h3>
+                    <p class="des">Duo para poros <br> Esfoliante Químico + Gel Clareador Antiacne</p>
+                    <p>R$159,98</p>
+                    <button onclick="adicionarAoCarrinho('Ácido Glicólico + Ácido Mandélico', 151.98,'imagens/D2.png')">Comprar</button>
+                    </div>
+                </div>
+                <div class="itens">
+                    <div class="produtos">
+                    <img src="imagens/D3.png">
+                    <h3>Peptide Cream + Eye Cream</h3>
+                    <p class="des">Duo para Pele Madura <br> Creme Anti-idade + Creme Clareador para Olhos</p>
+                    <p>R$303,98</p>
+                    <button onclick="adicionarAoCarrinho('Peptide Cream + Eye Cream', 303.98,'imagens/D3.png')">Comprar</button>
+                    </div>
+                </div>
+                <div class="itens">
+                    <div class="produtos">
+                    <img src="imagens/D4.png">
+                    <h3>Retinal + Calming Cream</h3>
+                    <p class="des">Duo Anti-Idade <br> Gel-creme Calmante + Sérum Anti-idade</p>
+                    <p>R$179,98</p>
+                    <button onclick="adicionarAoCarrinho('Retinal + Calming Cream', 179.98,'imagens/D4.png')">Comprar</button>
+                    </div>
+                </div>
+                 <div class="itens">
+                    <div class="produtos">
+                    <img src="imagens/R1.png">
+                    <h3>Rotina Cuidado Básico</h3>
+                    <p class="des">Limpador Glicerinado + Calming Cream + Protetor Solar</p>
+                    <p>R$169,97</p>
+                    <button onclick="adicionarAoCarrinho('Rotina Cuidado Básico', 169.97,'imagens/R1.png')">Comprar</button>
+                    </div>
+                </div>
+                 <div class="itens">
+                    <div class="produtos">
+                    <img src="imagens/R2.png">
+                    <h3>Rotina para Pele Oleosa</h3>
+                    <p class="des">Gel de Limpeza + Ácido Salicílico + Calming Cream + Protetor Solar</p>
+                    <p>R$259,97</p>
+                    <button onclick="adicionarAoCarrinho('Rotina para Pele Oleosa', 259.97,'imagens/R2.png')">Comprar</button>
+                    </div>
+                </div>
+                 <div class="itens">
+                    <div class="produtos">
+                    <img src="imagens/R3.png">
+                    <h3>Rotina para Pele Sensível</h3>
+                    <p class="des">Emulsão de Limpeza + Niacinamide + Intensive Cream + Protetor Solar </p>
+                    <p>R$309,97</p>
+                    <button onclick="adicionarAoCarrinho('Rotina para Pele Sensível', 309.97,'imagens/R3.png')">Comprar</button>
+                    </div>
+                </div>
+                 <div class="itens">
+                    <div class="produtos">
+                    <img src="imagens/R4.png">
+                    <h3>Rotina para Pele Mista</h3>
+                    <p class="des">Vitamina C + Calming Cream + Protetor Solar + Limpador Glicerinado</p>
+                    <p>R$269,96</p>
+                    <button onclick="adicionarAoCarrinho('Rotina para Pele Mista', 269.96,'imagens/R4.png')">Comprar</button>
+                    </div>
+                </div>
+                <div class="itens">
+                    <div class="produtos">
+                    <img src="imagens/img1.png">
+                    <h3>Gel-creme Hidratante Calmante</h3>
+                    <p class="des">Loção hidratante corporal <br> Extrato de aloe vera + Pantenol + Óleos vegetais</p>
+                    <p>R$47,49</p>
+                    <button onclick="adicionarAoCarrinho('Gel-creme Hidratante Calmante', 47.49,'imagens/img1.png')">Comprar</button>
+                    </div>
+                </div>
+                <div class="itens">
+                    <div class="produtos">
+                    <img src="imagens/img2.png">
+                    <h3>Protetor Solar FPS 60</h3>
+                    <p class="des">Filtro solar oil-free com toque seco <br>Glicerina + filtros orgânicos de última geração</p>
+                    <p>R$56,99</p>
+                    <button onclick="adicionarAoCarrinho('Protetor Solar FPS 60', 56.99,'imagens/img2.png')">Comprar</button>
+                    </div>
+                </div>
+                <div class="itens">
+                    <div class="produtos">
+                    <img src="imagens/img3.png">
+                    <h3>Esfoliante Químico - Ácido Glicólico</h3>
+                    <p class="des">Reduz poros e melhora a textura da pele <br> Ácido glicólico 10% + niacinamida + alfa-bisabolol</p>
+                    <p>R$75,99</p>
+                    <button onclick="adicionarAoCarrinho('Esfoliante Químico - Ácido Glicólico', 75.99,'imagens/img3.png')">Comprar</button>
+                    </div>
+                </div>
+                <div class="itens">
+                    <div class="produtos">
+                    <img src="imagens/img4.png">
+                    <h3>Ácido Mandélico</h3>
+                    <p class="des">Gel Clareador Antiacne <br> Ácido mandélico 7% + alfa-arbutin + alantoína</p>
+                    <p>R$75,99</p>
+                    <button onclick="adicionarAoCarrinho('Ácido Mandélico', 75.99,'imagens/img4.png')">Comprar</button>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div id="carrinho">
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
